@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mostafa Nouh | Front-End Developer</title>
+<meta name="description" content="Portfolio of Mostafa Nouh, front-end developer. Projects, skills, certificates and contact.">
+<meta name="theme-color" content="#050510">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mostafa Nouh | Front-End Developer">
+<meta property="og:description" content="Front-end developer working with HTML, CSS, JavaScript and React. Projects, certificates and contact.">
+<meta property="og:image" content="assets/avatar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mostafa Nouh | Front-End Developer">
+<meta name="twitter:description" content="Front-end developer working with HTML, CSS, JavaScript and React. Projects, certificates and contact.">
+<meta name="twitter:image" content="assets/avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050510'/%3E%3Ctext x='32' y='42' font-family='Inter,Arial' font-size='26' font-weight='800' fill='%2338bdf8' text-anchor='middle'%3EMN%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <p class="loader-title">Loading portfolio <span id="loader-count">0</span>%</p>
+  <div class="loader-track"><span class="loader-fill" id="loader-fill"></span></div>
+</div>
+
+<canvas class="stars" id="stars" aria-hidden="true"></canvas>
+
+<header class="nav-wrap">
+  <nav class="nav glass">
+    <a class="nav-logo" href="#home">MN</a>
+    <ul class="nav-links">
+      <li><a class="nav-link is-active" href="#home">Home</a></li>
+      <li><a class="nav-link" href="#about">About</a></li>
+      <li><a class="nav-link" href="#portfolio">Work</a></li>
+      <li><a class="nav-link" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-badge"><span class="badge-dot"></span> Front-End Developer · Egypt</p>
+        <h1 class="hero-title"><span class="grad-text">Welcome to</span><br>My Portfolio</h1>
+        <p class="hero-type">I build <span class="type-text" id="type-text"></span><span class="type-caret" aria-hidden="true"></span></p>
+        <p class="hero-lead">Front-end developer working with HTML, CSS, JavaScript and React. I care about clean layouts, fast pages and details you can feel. Right now I am building Naseej, a management system for textile factories.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#portfolio">View Projects</a>
+          <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        </div>
+        <div class="hero-social">
+          <span class="social-label">Find me</span>
+          <a class="icon-btn" href="https://github.com/mostafa-nouh-ERP" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.9 5.33.9 11.6c0 4.9 3.17 9.05 7.57 10.52.55.1.75-.24.75-.53v-1.9c-3.08.67-3.73-1.3-3.73-1.3-.5-1.28-1.23-1.62-1.23-1.62-1-.69.08-.67.08-.67 1.11.08 1.7 1.14 1.7 1.14.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.46-.28-5.05-1.23-5.05-5.48 0-1.21.43-2.2 1.14-2.98-.12-.28-.5-1.41.1-2.94 0 0 .93-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.6 1.53.22 2.66.11 2.94.71.78 1.14 1.77 1.14 2.98 0 4.26-2.6 5.2-5.07 5.47.4.35.76 1.03.76 2.08v3.08c0 .3.2.64.76.53 4.4-1.47 7.56-5.62 7.56-10.52C23.1 5.33 18.27.5 12 .5Z"/></svg>
+          </a>
+          <a class="icon-btn" href="https://www.linkedin.com/in/mostafa-nooh" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14Zm1.78 13.02H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/></svg>
+          </a>
+          <a class="icon-btn" href="mailto:mostafanooh75@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m3.6 7.4 8.4 5.6 8.4-5.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-badge-wrap">
+        <div class="badge-scene" id="badge-scene">
+          <span class="badge-anchor" aria-hidden="true"></span>
+          <div class="badge-swing" id="badge-swing">
+            <span class="badge-strap" aria-hidden="true"></span>
+            <span class="badge-clip" aria-hidden="true"></span>
+            <div class="id-card" id="id-card">
+              <div class="id-photo">
+                <img class="id-photo-img" src="assets/avatar.jpg" alt="Mostafa Nouh">
+              </div>
+              <div class="id-body">
+                <p class="id-name">Mostafa Nouh</p>
+                <p class="id-role">Front-End Developer</p>
+                <div class="id-meta">
+                  <span>Route Academy</span>
+                  <span>Egypt</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span class="id-glow" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-head reveal">
+      <span class="eyebrow">About</span>
+      <h2 class="section-title">Who I am</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-photo glass reveal">
+        <div class="photo-frame">
+          <img class="about-img" src="assets/portrait.jpg" alt="Mostafa Nouh at his graduation project presentation">
+        </div>
+      </div>
+
+      <div class="about-text reveal">
+        <p class="about-name">Mostafa <span class="grad-text">Nouh</span></p>
+        <p class="body-copy">I am a front-end developer from Egypt. I started with HTML and CSS, moved into JavaScript, and I am now building real interfaces with React. I like pages that load fast, work on a phone as well as a laptop, and feel simple to use.</p>
+        <p class="body-copy">Alongside my studies I built Naseej, a management system for textile factories: production, stock, workers, wages and accounts in one place. Building it is how I learned to connect a clean interface to real data.</p>
+
+        <div class="about-panels">
+          <div class="glass mini-card">
+            <h3 class="mini-title">Education</h3>
+            <ul class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <p class="timeline-name">Route Academy</p>
+                <p class="timeline-detail">Front-End Diploma · completed</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <p class="timeline-name">Faculty of Industry and Energy Technology</p>
+                <p class="timeline-detail">Delta Technological University · Software · graduate</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="glass mini-card">
+            <h3 class="mini-title">Experience</h3>
+            <ul class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <p class="timeline-name">Naseej</p>
+                <p class="timeline-detail">Designing and building a factory management system · 2026</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <p class="timeline-name">Front-end practice</p>
+                <p class="timeline-detail">HTML, CSS, JavaScript and React projects</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="glass stat reveal">
+        <span class="stat-icon" aria-hidden="true">◆</span>
+        <span class="stat-num" data-count="2">0</span>
+        <span class="stat-label">Projects</span>
+      </div>
+      <div class="glass stat reveal">
+        <span class="stat-icon" aria-hidden="true">✦</span>
+        <span class="stat-num" data-count="1">0</span>
+        <span class="stat-label">Certificates</span>
+      </div>
+      <div class="glass stat reveal">
+        <span class="stat-icon" aria-hidden="true">✧</span>
+        <span class="stat-num" data-count="17">0</span>
+        <span class="stat-label">Technologies</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="section-head reveal">
+      <span class="eyebrow">Skills</span>
+      <h2 class="section-title">What I work with</h2>
+      <p class="section-sub">The Route Academy front-end track, from the basics through React and Next.js.</p>
+    </div>
+
+    <div class="skills-grid">
+      <article class="glass skill-card reveal">
+        <h3 class="mini-title">Core web</h3>
+        <div class="tag-list">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript (ES6+)</span>
+          <span class="tag">DOM &amp; BOM</span>
+          <span class="tag">AJAX &amp; REST APIs</span>
+        </div>
+      </article>
+      <article class="glass skill-card reveal">
+        <h3 class="mini-title">Styling &amp; UI</h3>
+        <div class="tag-list">
+          <span class="tag">Sass (SCSS)</span>
+          <span class="tag">Bootstrap 5</span>
+          <span class="tag">Tailwind CSS</span>
+          <span class="tag">Responsive design</span>
+        </div>
+      </article>
+      <article class="glass skill-card reveal">
+        <h3 class="mini-title">React &amp; ecosystem</h3>
+        <div class="tag-list">
+          <span class="tag">React.js</span>
+          <span class="tag">React Hooks</span>
+          <span class="tag">Context API</span>
+          <span class="tag">React Router</span>
+          <span class="tag">Redux Toolkit</span>
+          <span class="tag">TanStack Query</span>
+          <span class="tag">Formik</span>
+          <span class="tag">React Hook Form</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Next.js (SSR)</span>
+        </div>
+      </article>
+      <article class="glass skill-card reveal">
+        <h3 class="mini-title">Tools &amp; practice</h3>
+        <div class="tag-list">
+          <span class="tag">Git &amp; GitHub</span>
+          <span class="tag">npm</span>
+          <span class="tag">JWT auth &amp; protected routes</span>
+          <span class="tag">Performance optimization</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="portfolio">
+    <div class="section-head reveal">
+      <span class="eyebrow">Portfolio</span>
+      <h2 class="section-title">Things I have made</h2>
+    </div>
+
+    <div class="tabs glass reveal" role="tablist" aria-label="Portfolio sections">
+      <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="projects">Projects</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="certificates">Certificates</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="achievements">Achievements</button>
+    </div>
+
+    <div class="panel is-active" data-panel="projects">
+      <div class="work-grid">
+      <article class="glass work-card is-stacked reveal">
+        <div class="work-preview mock-naseej" aria-hidden="true">
+          <div class="mock-bar"><span></span><span></span><span></span></div>
+          <div class="mock-body">
+            <div class="mock-side"></div>
+            <div class="mock-main">
+              <p class="mock-title">Naseej</p>
+              <div class="mock-stats">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mock-chart">
+                <span style="height:38%"></span><span style="height:62%"></span><span style="height:48%"></span><span style="height:80%"></span><span style="height:55%"></span><span style="height:92%"></span><span style="height:70%"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="work-body">
+          <div class="work-top">
+            <h3 class="work-title">Naseej</h3>
+            <span class="badge">Main project</span>
+          </div>
+          <p class="body-copy">A management system for textile factories. Production orders, yarn and fabric stock, machines, workers and wages, customer accounts and invoices, all in one place, in Arabic, and usable on a laptop, tablet or phone.</p>
+          <ul class="tag-list">
+            <li class="tag">HTML</li>
+            <li class="tag">CSS</li>
+            <li class="tag">JavaScript</li>
+            <li class="tag">React</li>
+            <li class="tag">Responsive UI</li>
+          </ul>
+          <div class="work-actions">
+            <button class="btn btn-solid btn-small" type="button" data-placeholder="project-details">Details</button>
+            <a class="btn btn-ghost btn-small" href="#contact">Ask me about it</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="glass work-card is-stacked reveal">
+        <div class="work-preview mock-return" aria-hidden="true">
+          <div class="map-sheet">
+            <div class="map-grid"></div>
+            <span class="map-pin pin-one"></span>
+            <span class="map-pin pin-two"></span>
+            <span class="map-pin pin-three"></span>
+            <div class="map-card">
+              <span class="map-card-dot"></span>
+              <span class="map-card-line"></span>
+              <span class="map-card-line short"></span>
+            </div>
+          </div>
+        </div>
+        <div class="work-body">
+          <div class="work-top">
+            <h3 class="work-title">RETURN</h3>
+            <span class="badge badge-muted">Graduation project</span>
+          </div>
+          <p class="body-copy">An AI-powered platform that helps reunite missing people, pets and lost items with their owners. It brings facial recognition, IoT GPS tracking and QR/NFC tags into one real-time system. Built with a team for my graduation project.</p>
+          <ul class="tag-list">
+            <li class="tag">Next.js</li>
+            <li class="tag">TypeScript</li>
+            <li class="tag">PostgreSQL</li>
+            <li class="tag">Supabase</li>
+            <li class="tag">Prisma</li>
+            <li class="tag">IoT</li>
+          </ul>
+          <div class="work-actions">
+            <span class="hint">Team project · Delta Technological University</span>
+          </div>
+        </div>
+      </article>
+      </div>
+    </div>
+
+    <div class="panel" data-panel="certificates">
+      <article class="glass work-card reveal">
+        <div class="work-preview mock-cert" aria-hidden="true">
+          <div class="cert-sheet">
+            <p class="cert-top">Route Academy</p>
+            <p class="cert-line"></p>
+            <p class="cert-line short"></p>
+            <p class="cert-seal">Completed</p>
+          </div>
+        </div>
+        <div class="work-body">
+          <div class="work-top">
+            <h3 class="work-title">Front-End Diploma</h3>
+            <span class="badge">Completed</span>
+          </div>
+          <p class="body-copy">Route Academy, Dokki. The full front-end track: HTML, CSS, JavaScript and React, with weekly tasks and a final project.</p>
+          <ul class="tag-list">
+            <li class="tag">Route Academy</li>
+            <li class="tag">Front-End</li>
+          </ul>
+          <div class="work-actions">
+            <span class="hint">Certificate image coming</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="panel" data-panel="achievements">
+      <article class="glass work-card reveal">
+        <div class="work-preview mock-achieve" aria-hidden="true">
+          <span class="achieve-star">★</span>
+          <span class="achieve-word">Live</span>
+        </div>
+        <div class="work-body">
+          <div class="work-top">
+            <h3 class="work-title">Naseej went live</h3>
+            <span class="badge">2026</span>
+          </div>
+          <p class="body-copy">Designed and shipped a full web product: a working system with its own accounts, an admin panel and a real factory using it every day.</p>
+          <ul class="tag-list">
+            <li class="tag">Shipped</li>
+            <li class="tag">Product</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="section-head reveal">
+      <span class="eyebrow">Contact</span>
+      <h2 class="section-title">Let's build something</h2>
+    </div>
+
+    <div class="contact-grid">
+      <form class="glass contact-form reveal" id="contact-form">
+        <div class="field">
+          <label class="field-label" for="name">Your name</label>
+          <input class="input" id="name" name="name" type="text" placeholder="Name" autocomplete="name">
+        </div>
+        <div class="field">
+          <label class="field-label" for="email">Your email</label>
+          <input class="input" id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email">
+        </div>
+        <div class="field">
+          <label class="field-label" for="message">Message</label>
+          <textarea class="input textarea" id="message" name="message" rows="5" placeholder="Tell me what you need"></textarea>
+        </div>
+        <button class="btn btn-solid btn-full" type="submit">Send message</button>
+        <p class="form-note" id="form-note">This opens your email app with the message ready to send.</p>
+      </form>
+
+      <div class="contact-side reveal">
+        <a class="glass contact-card" href="mailto:mostafanooh75@gmail.com">
+          <span class="contact-icon">✉</span>
+          <span class="contact-body">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">mostafanooh75@gmail.com</span>
+          </span>
+        </a>
+        <a class="glass contact-card" href="mailto:mostafanooh75@gmail.com">
+          <span class="contact-icon">✉</span>
+          <span class="contact-body">
+            <span class="contact-label">Second email</span>
+            <span class="contact-value">mostafanouh905@gmail.com</span>
+          </span>
+        </a>
+        <a class="glass contact-card" href="tel:+201098031958">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="contact-body">
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">010 9803 1958</span>
+          </span>
+        </a>
+        <a class="glass contact-card" href="https://wa.me/201098031958" target="_blank" rel="noopener">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="contact-body">
+            <span class="contact-label">WhatsApp</span>
+            <span class="contact-value">010 9803 1958</span>
+          </span>
+        </a>
+        <a class="glass contact-card" href="https://github.com/mostafa-nouh-ERP" target="_blank" rel="noopener">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.9 5.33.9 11.6c0 4.9 3.17 9.05 7.57 10.52.55.1.75-.24.75-.53v-1.9c-3.08.67-3.73-1.3-3.73-1.3-.5-1.28-1.23-1.62-1.23-1.62-1-.69.08-.67.08-.67 1.11.08 1.7 1.14 1.7 1.14.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.46-.28-5.05-1.23-5.05-5.48 0-1.21.43-2.2 1.14-2.98-.12-.28-.5-1.41.1-2.94 0 0 .93-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.6 1.53.22 2.66.11 2.94.71.78 1.14 1.77 1.14 2.98 0 4.26-2.6 5.2-5.07 5.47.4.35.76 1.03.76 2.08v3.08c0 .3.2.64.76.53 4.4-1.47 7.56-5.62 7.56-10.52C23.1 5.33 18.27.5 12 .5Z"/></svg>
+          </span>
+          <span class="contact-body">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">mostafa-nouh-ERP</span>
+          </span>
+        </a>
+        <a class="glass contact-card" href="https://www.linkedin.com/in/mostafa-nooh" target="_blank" rel="noopener">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14Zm1.78 13.02H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/></svg>
+          </span>
+          <span class="contact-body">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">mostafa-nooh</span>
+          </span>
+        </a>
+        <div class="glass contact-card is-static">
+          <span class="contact-icon">⌖</span>
+          <span class="contact-body">
+            <span class="contact-label">Location</span>
+            <span class="contact-value">Egypt</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="footer-logo">MN</span>
+      <div>
+        <p class="footer-name">Mostafa Nouh</p>
+        <p class="footer-tag">Front-end developer. Clean layouts, fast pages.</p>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#portfolio">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="footer-social">
+      <a class="icon-btn" href="https://github.com/mostafa-nouh-ERP" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.9 5.33.9 11.6c0 4.9 3.17 9.05 7.57 10.52.55.1.75-.24.75-.53v-1.9c-3.08.67-3.73-1.3-3.73-1.3-.5-1.28-1.23-1.62-1.23-1.62-1-.69.08-.67.08-.67 1.11.08 1.7 1.14 1.7 1.14.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.46-.28-5.05-1.23-5.05-5.48 0-1.21.43-2.2 1.14-2.98-.12-.28-.5-1.41.1-2.94 0 0 .93-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.6 1.53.22 2.66.11 2.94.71.78 1.14 1.77 1.14 2.98 0 4.26-2.6 5.2-5.07 5.47.4.35.76 1.03.76 2.08v3.08c0 .3.2.64.76.53 4.4-1.47 7.56-5.62 7.56-10.52C23.1 5.33 18.27.5 12 .5Z"/></svg>
+      </a>
+      <a class="icon-btn" href="https://www.linkedin.com/in/mostafa-nooh" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14Zm1.78 13.02H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/></svg>
+      </a>
+      <a class="icon-btn" href="mailto:mostafanooh75@gmail.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m3.6 7.4 8.4 5.6 8.4-5.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+  <p class="footer-copy">© 2026 Mostafa Nouh</p>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
