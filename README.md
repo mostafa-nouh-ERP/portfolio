@@ -10,6 +10,7 @@
 - `script.js` — التحميل، النجوم، الكتابة المتحركة، البادج 3D، التبويبات، الفورم
 - `assets/avatar.jpg` — صورتك في البادج
 - `assets/portrait.jpg` — صورتك في قسم About
+- `assets/naseej-production.jpg` — سكرين شوت من حساب الديمو بتاع نسيج (بيانات تجريبية، مفيش أسماء ولا أرقام حقيقية)
 
 مفيش أي مكتبات ولا Bootstrap ولا إنترنت مطلوب غير خط Google Fonts (ولو مفيش نت، الخط بيرجع لخط النظام).
 
@@ -22,6 +23,8 @@
 - **الاسم أو اللقب**: في `index.html` دوّر على `Mostafa Nouh` و `Front-End Developer`.
 - **صورة البادج**: بدّل `assets/avatar.jpg` (مربعة أفضل).
 - **صورة About**: بدّل `assets/portrait.jpg` (نسبة 4:5).
+- **صورة نسيج**: بدّل `assets/naseej-production.jpg` بأي سكرين شوت تاني من حساب الديمو (بلاش أي بيانات مصنع حقيقي).
+- **صورة الشهادة**: حط الصورة في `assets/certificate.jpg`، وفي قسم Certificates بدّل البلوك `<div class="cert-doc">...</div>` بـ `<img class="work-shot" src="assets/certificate.jpg" alt="Route Academy certificate">`.
 - **لينكدإن**: اللينك https://www.linkedin.com/in/mostafa-nooh محطوط في الكارت وفي أيقونات الهيرو والفوتر. لو غيّرته، دوّر على `mostafa-nooh` في `index.html`.
 - **التليفون / واتساب**: الرقم `01098031958` في كرتين في قسم Contact: كارت Phone بيفتح الاتصال (`tel:+201098031958`) وكارت WhatsApp بيفتح الشات (`https://wa.me/201098031958`). لو غيّرت الرقم، غيّره في الاتنين.
 - **الإيميل**: الإيميل الأساسي `mostafanooh75@gmail.com` (الفورم وأيقونات الإيميل بيبعتوا عليه). وفيه كارت تاني بالإيميل `mostafanouh905@gmail.com`. لو عايز تشيل التاني، امسح الكارت بتاعه من `index.html`، ولو عايز تغيّر إيميل الفورم عدّل `mailto:` في `script.js`.

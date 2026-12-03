@@ -1,3 +1,4 @@
+/* Loading screen: counts to 100, then fades out */
 const loader = document.getElementById("loader");
 const loaderCount = document.getElementById("loader-count");
 const loaderFill = document.getElementById("loader-fill");
@@ -21,6 +22,7 @@ window.addEventListener("load", () => {
   setTimeout(() => loader.classList.add("is-done"), 200);
 });
 
+/* Starfield background, drawn on a canvas */
 const canvas = document.getElementById("stars");
 const ctx = canvas.getContext("2d");
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -76,6 +78,7 @@ window.addEventListener("mousemove", (event) => {
   mouseY = (event.clientY / window.innerHeight - 0.5) * 2;
 });
 
+/* Typing subtitle in the hero */
 const typeText = document.getElementById("type-text");
 const phrases = ["clean interfaces.", "fast, responsive pages.", "React apps.", "systems that work."];
 let phraseIndex = 0;
@@ -112,6 +115,7 @@ if (reduceMotion) {
   setTimeout(typeLoop, 900);
 }
 
+/* Highlight the nav link of the section in view */
 const sections = document.querySelectorAll("main section");
 const navLinks = document.querySelectorAll(".nav-link");
 
@@ -129,6 +133,7 @@ function setActiveLink() {
 window.addEventListener("scroll", setActiveLink, { passive: true });
 setActiveLink();
 
+/* Fade sections in as they scroll into view */
 const revealItems = document.querySelectorAll(".reveal");
 const canObserve = "IntersectionObserver" in window;
 
@@ -147,6 +152,7 @@ const revealObserver = new IntersectionObserver((entries) => {
 
 revealItems.forEach((item) => revealObserver.observe(item));
 
+/* Count the stat numbers up when they appear */
 const counters = document.querySelectorAll(".stat-num");
 const counterObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
@@ -168,6 +174,7 @@ const counterObserver = new IntersectionObserver((entries) => {
 
 counters.forEach((counter) => counterObserver.observe(counter));
 
+/* Portfolio tabs */
 const tabs = document.querySelectorAll(".tab");
 const panels = document.querySelectorAll(".panel");
 
@@ -185,6 +192,7 @@ tabs.forEach((tab) => {
   });
 });
 
+/* 3D badge: spring swing, drag and pointer tilt */
 const swing = document.getElementById("badge-swing");
 const scene = document.getElementById("badge-scene");
 
@@ -269,6 +277,7 @@ if (swing && scene) {
   });
 }
 
+/* Back-to-top button */
 const toTop = document.getElementById("to-top");
 
 window.addEventListener("scroll", () => {
@@ -279,6 +288,7 @@ toTop.addEventListener("click", () => {
   window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
 });
 
+/* Contact form: validate, then open the mail app */
 const contactForm = document.getElementById("contact-form");
 const formNote = document.getElementById("form-note");
 
@@ -297,11 +307,4 @@ contactForm.addEventListener("submit", (event) => {
   const body = encodeURIComponent(message + "\n\nFrom: " + name + " (" + email + ")");
   window.location.href = "mailto:mostafanooh75@gmail.com?subject=" + subject + "&body=" + body;
   formNote.textContent = "Opening your email app...";
-});
-
-document.querySelectorAll('[data-placeholder="project-details"]').forEach((button) => {
-  button.addEventListener("click", () => {
-    button.textContent = "Details coming soon";
-    button.disabled = true;
-  });
 });

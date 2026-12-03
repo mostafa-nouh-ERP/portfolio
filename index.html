@@ -22,13 +22,16 @@
 </head>
 <body>
 
+<!-- Loading screen -->
 <div class="loader" id="loader">
   <p class="loader-title">Loading portfolio <span id="loader-count">0</span>%</p>
   <div class="loader-track"><span class="loader-fill" id="loader-fill"></span></div>
 </div>
 
+<!-- Starfield background -->
 <canvas class="stars" id="stars" aria-hidden="true"></canvas>
 
+<!-- Navbar -->
 <header class="nav-wrap">
   <nav class="nav glass">
     <a class="nav-logo" href="#home">MN</a>
@@ -43,6 +46,7 @@
 
 <main>
 
+  <!-- Hero -->
   <section class="hero" id="home">
     <div class="hero-inner">
       <div class="hero-copy">
@@ -94,6 +98,7 @@
     </div>
   </section>
 
+  <!-- About -->
   <section class="section" id="about">
     <div class="section-head reveal">
       <span class="eyebrow">About</span>
@@ -110,7 +115,7 @@
       <div class="about-text reveal">
         <p class="about-name">Mostafa <span class="grad-text">Nouh</span></p>
         <p class="body-copy">I am a front-end developer from Egypt. I started with HTML and CSS, moved into JavaScript, and I am now building real interfaces with React. I like pages that load fast, work on a phone as well as a laptop, and feel simple to use.</p>
-        <p class="body-copy">Alongside my studies I built Naseej, a management system for textile factories: production, stock, workers, wages and accounts in one place. Building it is how I learned to connect a clean interface to real data.</p>
+        <p class="body-copy">Alongside my studies I built the interface of Naseej, a management system for textile factories: production, stock, workers, wages and accounts in one place. Working on it is how I learned to connect a clean interface to real data.</p>
 
         <div class="about-panels">
           <div class="glass mini-card">
@@ -167,6 +172,7 @@
     </div>
   </section>
 
+  <!-- Skills -->
   <section class="section" id="skills">
     <div class="section-head reveal">
       <span class="eyebrow">Skills</span>
@@ -221,6 +227,7 @@
     </div>
   </section>
 
+  <!-- Projects, certificates, achievements -->
   <section class="section" id="portfolio">
     <div class="section-head reveal">
       <span class="eyebrow">Portfolio</span>
@@ -235,126 +242,143 @@
 
     <div class="panel is-active" data-panel="projects">
       <div class="work-grid">
-      <article class="glass work-card is-stacked reveal">
-        <div class="work-preview mock-naseej" aria-hidden="true">
-          <div class="mock-bar"><span></span><span></span><span></span></div>
-          <div class="mock-body">
-            <div class="mock-side"></div>
-            <div class="mock-main">
-              <p class="mock-title">Naseej</p>
-              <div class="mock-stats">
-                <span></span><span></span><span></span>
-              </div>
-              <div class="mock-chart">
-                <span style="height:38%"></span><span style="height:62%"></span><span style="height:48%"></span><span style="height:80%"></span><span style="height:55%"></span><span style="height:92%"></span><span style="height:70%"></span>
-              </div>
+        <article class="glass work-card reveal">
+          <figure class="work-preview shot-preview">
+            <div class="shot-frame">
+              <div class="shot-bar"><span></span><span></span><span></span></div>
+              <img class="work-shot" src="assets/naseej-production.jpg" alt="Naseej production screen: a list of weaving entries with fabric type, colour and metres" width="960" height="430">
+            </div>
+            <figcaption class="shot-note">Demo account, sample data</figcaption>
+          </figure>
+          <div class="work-body">
+            <div class="work-top">
+              <h3 class="work-title">Naseej</h3>
+              <span class="badge">Live product</span>
+            </div>
+            <p class="body-copy">An Arabic ERP for small textile weaving factories. It runs the working day: what came off the loom, what went into stock, who worked and what they are owed, and what each customer still has to pay.</p>
+            <ul class="feature-list">
+              <li>Production entered by fabric type, colour and metres as the work happens</li>
+              <li>Yarn and fabric stock, machines and maintenance, workers and wages</li>
+              <li>Customer and supplier accounts, cheques, dyehouses and toll manufacturing</li>
+              <li>Fabric-dispatch invoice as a printable PDF, ready to send on WhatsApp</li>
+              <li>Entries keep working offline and sync later, on laptop, tablet or phone</li>
+            </ul>
+            <dl class="work-meta">
+              <div><dt>Role</dt><dd>Product owner and front-end developer</dd></div>
+              <div><dt>Stack</dt><dd>HTML, CSS and JavaScript, REST APIs</dd></div>
+              <div><dt>Outcome</dt><dd>In daily use in a working factory since Dec 2026</dd></div>
+            </dl>
+            <div class="work-actions">
+              <a class="btn btn-ghost btn-small" href="#contact">Ask me about it</a>
             </div>
           </div>
-        </div>
-        <div class="work-body">
-          <div class="work-top">
-            <h3 class="work-title">Naseej</h3>
-            <span class="badge">Main project</span>
-          </div>
-          <p class="body-copy">A management system for textile factories. Production orders, yarn and fabric stock, machines, workers and wages, customer accounts and invoices, all in one place, in Arabic, and usable on a laptop, tablet or phone.</p>
-          <ul class="tag-list">
-            <li class="tag">HTML</li>
-            <li class="tag">CSS</li>
-            <li class="tag">JavaScript</li>
-            <li class="tag">React</li>
-            <li class="tag">Responsive UI</li>
-          </ul>
-          <div class="work-actions">
-            <button class="btn btn-solid btn-small" type="button" data-placeholder="project-details">Details</button>
-            <a class="btn btn-ghost btn-small" href="#contact">Ask me about it</a>
-          </div>
-        </div>
-      </article>
+        </article>
 
-      <article class="glass work-card is-stacked reveal">
-        <div class="work-preview mock-return" aria-hidden="true">
-          <div class="map-sheet">
-            <div class="map-grid"></div>
-            <span class="map-pin pin-one"></span>
-            <span class="map-pin pin-two"></span>
-            <span class="map-pin pin-three"></span>
-            <div class="map-card">
-              <span class="map-card-dot"></span>
-              <span class="map-card-line"></span>
-              <span class="map-card-line short"></span>
+        <article class="glass work-card is-reversed reveal">
+          <div class="work-preview mock-return" aria-hidden="true">
+            <div class="map-sheet">
+              <div class="map-grid"></div>
+              <span class="map-pin pin-one"></span>
+              <span class="map-pin pin-two"></span>
+              <span class="map-pin pin-three"></span>
+              <div class="map-card">
+                <span class="map-card-dot"></span>
+                <span class="map-card-line"></span>
+                <span class="map-card-line short"></span>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="work-body">
-          <div class="work-top">
-            <h3 class="work-title">RETURN</h3>
-            <span class="badge badge-muted">Graduation project</span>
+          <div class="work-body">
+            <div class="work-top">
+              <h3 class="work-title">RETURN</h3>
+              <span class="badge badge-muted">Graduation project</span>
+            </div>
+            <p class="body-copy">A platform for reuniting missing people, pets and lost items with their owners. Facial recognition, GPS tracking and QR/NFC tags feed one real-time system instead of three separate apps.</p>
+            <ul class="feature-list">
+              <li>Face matching against a photo, to spot a missing person in a reported sighting</li>
+              <li>GPS trackers for pets and belongings, with live location on a map</li>
+              <li>QR and NFC tags that open the owner's contact page when scanned</li>
+              <li>Alerts to the owner and to nearby users the moment a match is reported</li>
+            </ul>
+            <dl class="work-meta">
+              <div><dt>Role</dt><dd>Team project, presented at Delta Technological University</dd></div>
+              <div><dt>Stack</dt><dd>Next.js, TypeScript, PostgreSQL, Supabase, Prisma, IoT</dd></div>
+              <div><dt>Outcome</dt><dd>Delivered as my graduation project, 2026</dd></div>
+            </dl>
+            <div class="work-actions">
+              <a class="btn btn-ghost btn-small" href="#contact">Ask me about it</a>
+            </div>
           </div>
-          <p class="body-copy">An AI-powered platform that helps reunite missing people, pets and lost items with their owners. It brings facial recognition, IoT GPS tracking and QR/NFC tags into one real-time system. Built with a team for my graduation project.</p>
-          <ul class="tag-list">
-            <li class="tag">Next.js</li>
-            <li class="tag">TypeScript</li>
-            <li class="tag">PostgreSQL</li>
-            <li class="tag">Supabase</li>
-            <li class="tag">Prisma</li>
-            <li class="tag">IoT</li>
-          </ul>
-          <div class="work-actions">
-            <span class="hint">Team project · Delta Technological University</span>
-          </div>
-        </div>
-      </article>
+        </article>
       </div>
     </div>
 
     <div class="panel" data-panel="certificates">
       <article class="glass work-card reveal">
-        <div class="work-preview mock-cert" aria-hidden="true">
-          <div class="cert-sheet">
-            <p class="cert-top">Route Academy</p>
-            <p class="cert-line"></p>
-            <p class="cert-line short"></p>
-            <p class="cert-seal">Completed</p>
+        <!-- Certificate slot: replace the .cert-doc block with an image of the Route Academy certificate (assets/certificate.jpg) when the scan is ready -->
+        <figure class="work-preview cert-preview">
+          <div class="cert-doc">
+            <span class="cert-seal">Route</span>
+            <p class="cert-issuer">Route Academy</p>
+            <p class="cert-kicker">Certificate of completion</p>
+            <p class="cert-name">Mostafa Nouh</p>
+            <p class="cert-course">Front-End Development Diploma</p>
+            <div class="cert-foot"><span>Dokki, Cairo</span><span>2026</span></div>
           </div>
-        </div>
+        </figure>
         <div class="work-body">
           <div class="work-top">
             <h3 class="work-title">Front-End Diploma</h3>
             <span class="badge">Completed</span>
           </div>
-          <p class="body-copy">Route Academy, Dokki. The full front-end track: HTML, CSS, JavaScript and React, with weekly tasks and a final project.</p>
-          <ul class="tag-list">
-            <li class="tag">Route Academy</li>
-            <li class="tag">Front-End</li>
+          <p class="body-copy">The full front-end track at Route Academy, Dokki: HTML, CSS and JavaScript, then React, with weekly tasks and a final project.</p>
+          <ul class="feature-list">
+            <li>HTML, CSS and responsive layout from scratch</li>
+            <li>JavaScript, the DOM, AJAX and REST APIs</li>
+            <li>React, hooks, routing and state management</li>
           </ul>
-          <div class="work-actions">
-            <span class="hint">Certificate image coming</span>
-          </div>
+          <dl class="work-meta">
+            <div><dt>Where</dt><dd>Route Academy, Dokki, Cairo</dd></div>
+            <div><dt>Finished</dt><dd>2026</dd></div>
+          </dl>
         </div>
       </article>
     </div>
 
     <div class="panel" data-panel="achievements">
-      <article class="glass work-card reveal">
-        <div class="work-preview mock-achieve" aria-hidden="true">
-          <span class="achieve-star">★</span>
-          <span class="achieve-word">Live</span>
+      <article class="glass achieve-card reveal">
+        <div class="achieve-head">
+          <span class="eyebrow">Milestones</span>
+          <h3 class="work-title">What I have shipped</h3>
         </div>
-        <div class="work-body">
-          <div class="work-top">
-            <h3 class="work-title">Naseej went live</h3>
-            <span class="badge">2026</span>
-          </div>
-          <p class="body-copy">Designed and shipped a full web product: a working system with its own accounts, an admin panel and a real factory using it every day.</p>
-          <ul class="tag-list">
-            <li class="tag">Shipped</li>
-            <li class="tag">Product</li>
-          </ul>
-        </div>
+        <ol class="milestone-list">
+          <li>
+            <span class="milestone-year">2026</span>
+            <div>
+              <h4 class="milestone-title">Naseej went live in a real factory</h4>
+              <p class="body-copy">A product I own and shipped, now running daily production, stock and wages for a working weaving factory.</p>
+            </div>
+          </li>
+          <li>
+            <span class="milestone-year">2026</span>
+            <div>
+              <h4 class="milestone-title">Graduation project: RETURN</h4>
+              <p class="body-copy">Presented a team-built platform for reuniting missing people, pets and items, at Delta Technological University.</p>
+            </div>
+          </li>
+          <li>
+            <span class="milestone-year">2026</span>
+            <div>
+              <h4 class="milestone-title">Front-End Diploma, Route Academy</h4>
+              <p class="body-copy">Finished the full front-end track, from HTML and CSS through to React, with weekly tasks and a final project.</p>
+            </div>
+          </li>
+        </ol>
       </article>
     </div>
   </section>
 
+  <!-- Contact -->
   <section class="section" id="contact">
     <div class="section-head reveal">
       <span class="eyebrow">Contact</span>
@@ -443,6 +467,7 @@
 
 </main>
 
+<!-- Footer -->
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-brand">
