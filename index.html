@@ -8,16 +8,21 @@
 <meta name="theme-color" content="#050510">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mostafa Nouh | Front-End Developer">
-<meta property="og:description" content="Front-end developer working with HTML, CSS, JavaScript and React. Projects, certificates and contact.">
-<meta property="og:image" content="assets/avatar.jpg">
+<meta property="og:description" content="Front-end developer working with HTML, CSS and JavaScript. Projects, certificates and contact.">
+<meta property="og:url" content="https://mostafa-nouh.pages.dev/">
+<meta property="og:site_name" content="Mostafa Nouh">
+<meta property="og:image" content="https://mostafa-nouh.pages.dev/images/og-image.jpg">
+<meta property="og:image:secure_url" content="https://mostafa-nouh.pages.dev/images/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mostafa Nouh, Front-End Developer">
+<link rel="canonical" href="https://mostafa-nouh.pages.dev/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mostafa Nouh | Front-End Developer">
-<meta name="twitter:description" content="Front-end developer working with HTML, CSS, JavaScript and React. Projects, certificates and contact.">
-<meta name="twitter:image" content="assets/avatar.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta name="twitter:description" content="Front-end developer working with HTML, CSS and JavaScript. Projects, certificates and contact.">
+<meta name="twitter:image" content="https://mostafa-nouh.pages.dev/images/og-image.jpg">
+<link rel="stylesheet" href="css/style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050510'/%3E%3Ctext x='32' y='42' font-family='Inter,Arial' font-size='26' font-weight='800' fill='%2338bdf8' text-anchor='middle'%3EMN%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -80,7 +85,7 @@
             <span class="badge-clip" aria-hidden="true"></span>
             <div class="id-card" id="id-card">
               <div class="id-photo">
-                <img class="id-photo-img" src="assets/avatar.jpg" alt="Mostafa Nouh">
+                <img class="id-photo-img" src="images/avatar.jpg" alt="Mostafa Nouh">
               </div>
               <div class="id-body">
                 <p class="id-name">Mostafa Nouh</p>
@@ -108,7 +113,7 @@
     <div class="about-grid">
       <div class="about-photo glass reveal">
         <div class="photo-frame">
-          <img class="about-img" src="assets/portrait.jpg" alt="Mostafa Nouh at his graduation project presentation">
+          <img class="about-img" src="images/portrait.jpg" alt="Mostafa Nouh at his graduation project presentation">
         </div>
       </div>
 
@@ -246,7 +251,7 @@
           <figure class="work-preview shot-preview">
             <div class="shot-frame">
               <div class="shot-bar"><span></span><span></span><span></span></div>
-              <img class="work-shot" src="assets/naseej-production.jpg" alt="Naseej production screen: a list of weaving entries with fabric type, colour and metres" width="960" height="430">
+              <img class="work-shot" src="images/naseej-production.jpg" alt="Naseej production screen: a list of weaving entries with fabric type, colour and metres" width="960" height="430">
             </div>
             <figcaption class="shot-note">Demo account, sample data</figcaption>
           </figure>
@@ -276,35 +281,29 @@
         </article>
 
         <article class="glass work-card is-reversed reveal">
-          <div class="work-preview mock-return" aria-hidden="true">
-            <div class="map-sheet">
-              <div class="map-grid"></div>
-              <span class="map-pin pin-one"></span>
-              <span class="map-pin pin-two"></span>
-              <span class="map-pin pin-three"></span>
-              <div class="map-card">
-                <span class="map-card-dot"></span>
-                <span class="map-card-line"></span>
-                <span class="map-card-line short"></span>
-              </div>
+          <figure class="work-preview shot-preview">
+            <div class="shot-frame">
+              <div class="shot-bar"><span></span><span></span><span></span></div>
+              <img class="work-shot" src="images/return-report-missing.png" alt="RETURN report screen: a missing person report form with photo upload, last known location and an AI match preview" width="1328" height="748">
             </div>
-          </div>
+            <figcaption class="shot-note">Screenshot from the project</figcaption>
+          </figure>
           <div class="work-body">
             <div class="work-top">
               <h3 class="work-title">RETURN</h3>
               <span class="badge badge-muted">Graduation project</span>
             </div>
-            <p class="body-copy">A platform for reuniting missing people, pets and lost items with their owners. Facial recognition, GPS tracking and QR/NFC tags feed one real-time system instead of three separate apps.</p>
+            <p class="body-copy">A platform for reuniting missing children, elderly people and people with special needs with their families. Facial recognition, GPS wristbands and QR/NFC tags feed one real-time system.</p>
             <ul class="feature-list">
               <li>Face matching against a photo, to spot a missing person in a reported sighting</li>
-              <li>GPS trackers for pets and belongings, with live location on a map</li>
+              <li>A GPS wristband that reports live location, with geofence and fall alerts</li>
               <li>QR and NFC tags that open the owner's contact page when scanned</li>
-              <li>Alerts to the owner and to nearby users the moment a match is reported</li>
+              <li>Alerts to the reporter and the admin the moment a match is reported</li>
             </ul>
             <dl class="work-meta">
-              <div><dt>Role</dt><dd>Team project, presented at Delta Technological University</dd></div>
+              <div><dt>Role</dt><dd>Front-end and IoT</dd></div>
               <div><dt>Stack</dt><dd>Next.js, TypeScript, PostgreSQL, Supabase, Prisma, IoT</dd></div>
-              <div><dt>Outcome</dt><dd>Delivered as my graduation project, 2026</dd></div>
+              <div><dt>Outcome</dt><dd>Graduation project, Faculty of Industry and Energy Technology, Delta Technological University, 2026</dd></div>
             </dl>
             <div class="work-actions">
               <a class="btn btn-ghost btn-small" href="#contact">Ask me about it</a>
@@ -316,7 +315,7 @@
 
     <div class="panel" data-panel="certificates">
       <article class="glass work-card reveal">
-        <!-- Certificate slot: replace the .cert-doc block with an image of the Route Academy certificate (assets/certificate.jpg) when the scan is ready -->
+        <!-- Certificate slot: replace the .cert-doc block with an image of the Route Academy certificate (images/certificate.jpg) when the scan is ready -->
         <figure class="work-preview cert-preview">
           <div class="cert-doc">
             <span class="cert-seal">Route</span>
@@ -364,7 +363,7 @@
             <span class="milestone-year">2026</span>
             <div>
               <h4 class="milestone-title">Graduation project: RETURN</h4>
-              <p class="body-copy">Presented a team-built platform for reuniting missing people, pets and items, at Delta Technological University.</p>
+              <p class="body-copy">Presented a team-built platform for reuniting missing people with their families, at Delta Technological University.</p>
             </div>
           </li>
           <li>
@@ -501,6 +500,6 @@
 
 <button class="to-top" id="to-top" type="button" aria-label="Back to top">↑</button>
 
-<script src="script.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>
